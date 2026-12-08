@@ -13,5 +13,6 @@ class Solution(object):
 # Complexity is O(m x n), two nested loops and is O(n^2) if the matrix is a square.
 # Space is O(m x n) for the table. 
 #
-# Base case is if the table is 1x1 meaning it can only move once. 
+# Base case is if the table is either only one row or only column,
+# because then it can only move one direction so it is the size of that row or column
 # 
