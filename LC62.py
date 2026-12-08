@@ -14,5 +14,5 @@ class Solution(object):
 # Space is O(m x n) for the table. 
 #
 # Base case is if the table is either only one row or only column,
-# because then it can only move one direction so it is the size of that row or column
+# because then it can only move one direction so it is 1 since there is only one path.
 # 
