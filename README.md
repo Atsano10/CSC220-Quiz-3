@@ -21,7 +21,7 @@
 
 ---
 
-## Questions
+## Question
 
 ### Problem 1: Unique Paths (LeetCode #62)
 
